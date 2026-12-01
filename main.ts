@@ -1,3 +1,4 @@
+// One-line gym excuse: legs still negotiating the terms of yesterday's squats.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 const ENTRY = `Skipping today — my legs are still negotiating the terms of yesterday's squats, and they're winning.`;
